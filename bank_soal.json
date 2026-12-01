@@ -1,401 +1,739 @@
 {
-  "exam_title": "Ujian Semester Kimia Kelas XII - Koligatif, Redoks/Elektrokimia, Turunan Hidrokarbon",
+  "title": "Ujian Kimia Kelas XII - Semester Ganjil",
+  "description": "Materi: Sifat Koligatif Larutan, Redoks & Elektrokimia, Turunan Hidrokarbon (Aldehida-Keton) | 50 Soal (100 Menit)",
   "duration_minutes": 100,
-  "instructions": "PETUNJUK PENGERJAAN:\n1. Bacalah soal dengan cermat dan teliti.\n2. Soal Pilihan Ganda Tunggal (No. 1-30): Pilih SATU jawaban yang paling benar (A, B, C, D, atau E).\n3. Soal MCMA / Pilihan Ganda Jawaban Lebih dari Satu (No. 31-45): Pilih SEMUA jawaban yang benar. Opsi pada soal MCMA diberi nomor 1, 2, 3, 4, 5. Jawaban benar jika seluruh opsi benar dipilih dan tidak ada opsi salah yang dipilih.\n4. Soal Uraian (No. 46-50): Jawablah secara singkat, jelas, dan sistematis. Tuliskan langkah perhitungan jika diperlukan.\n5. Waktu pengerjaan 100 menit. Kerjakan secara mandiri dan jujur.",
+  "max_score": 100,
   "questions": [
     {
-      "id": 1,
-      "type": "single_choice",
+      "no": 1,
+      "type": "pg",
       "question": "Molalitas larutan menyatakan …",
-      "options": ["mol zat terlarut per liter larutan", "mol zat terlarut per kg pelarut", "gram zat terlarut per kg larutan", "mol pelarut per kg larutan", "gram zat terlarut per liter larutan"],
-      "rubric": null,
+      "options": [
+        "mol zat terlarut per liter larutan",
+        "mol zat terlarut per kg pelarut",
+        "gram zat terlarut per kg larutan",
+        "mol pelarut per kg larutan",
+        "gram zat terlarut per liter larutan"
+      ],
+      "answer": "B",
       "score": 1
     },
     {
-      "id": 2,
-      "type": "single_choice",
+      "no": 2,
+      "type": "pg",
       "question": "Tekanan uap air murni pada suhu tertentu 31,82 mmHg. Larutan mengandung 0,2 mol glukosa dalam 0,8 mol air. Penurunan tekanan uap larutan adalah …",
-      "options": ["3,182 mmHg", "6,364 mmHg", "12,728 mmHg", "25,456 mmHg", "31,820 mmHg"],
-      "rubric": null,
+      "options": [
+        "3,182 mmHg",
+        "6,364 mmHg",
+        "12,728 mmHg",
+        "25,456 mmHg",
+        "31,820 mmHg"
+      ],
+      "answer": "B",
       "score": 1
     },
     {
-      "id": 3,
-      "type": "single_choice",
-      "question": "Larutan NaCl 0,1 m memiliki Kb air = 0,52°C/m dan i=2. Kenaikan titik didih larutan tersebut adalah …",
-      "options": ["0,026°C", "0,052°C", "0,104°C", "0,208°C", "0,520°C"],
-      "rubric": null,
+      "no": 3,
+      "type": "pg",
+      "question": "Larutan NaCl 0,1 m memiliki K<sub>b</sub> air = 0,52°C/m dan i = 2. Kenaikan titik didih larutan tersebut adalah …",
+      "options": [
+        "0,026°C",
+        "0,052°C",
+        "0,104°C",
+        "0,208°C",
+        "0,520°C"
+      ],
+      "answer": "C",
       "score": 1
     },
     {
-      "id": 4,
-      "type": "single_choice",
-      "question": "Larutan urea 0,5 m memiliki Kf air = 1,86°C/m. Titik beku larutan tersebut adalah …",
-      "options": ["−0,93°C", "−1,86°C", "−0,465°C", "0°C", "+0,93°C"],
-      "rubric": null,
+      "no": 4,
+      "type": "pg",
+      "question": "Larutan urea 0,5 m memiliki K<sub>f</sub> air = 1,86°C/m. Titik beku larutan tersebut adalah …",
+      "options": [
+        "−0,93°C",
+        "−1,86°C",
+        "−0,465°C",
+        "0°C",
+        "+0,93°C"
+      ],
+      "answer": "A",
       "score": 1
     },
     {
-      "id": 5,
-      "type": "single_choice",
-      "question": "Larutan CaCl2 merupakan elektrolit kuat. Faktor Van’t Hoff (i) untuk larutan CaCl2 adalah …",
-      "options": ["1", "2", "3", "4", "5"],
-      "rubric": null,
+      "no": 5,
+      "type": "pg",
+      "question": "Larutan CaCl<sub>2</sub> merupakan elektrolit kuat. Faktor Van’t Hoff (i) untuk larutan CaCl<sub>2</sub> adalah …",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": "C",
       "score": 1
     },
     {
-      "id": 6,
-      "type": "single_choice",
+      "no": 6,
+      "type": "pg",
       "question": "Dalam pembuatan es krim tradisional, garam ditambahkan ke es batu karena …",
-      "options": ["menaikkan titik beku campuran", "menurunkan titik beku campuran es-air", "menaikkan tekanan uap campuran", "membuat es batu menjadi lebih hangat", "mencegah es batu mencair"],
-      "rubric": null,
+      "options": [
+        "menaikkan titik beku campuran",
+        "menurunkan titik beku campuran es-air",
+        "menaikkan tekanan uap campuran",
+        "membuat es batu menjadi lebih hangat",
+        "mencegah es batu mencair"
+      ],
+      "answer": "B",
       "score": 1
     },
     {
-      "id": 7,
-      "type": "single_choice",
+      "no": 7,
+      "type": "pg",
       "question": "Di dataran tinggi, air mendidih pada suhu kurang dari 100°C karena …",
-      "options": ["tekanan atmosfer lebih rendah", "air di dataran tinggi lebih dingin", "gravitasi lebih kecil", "air tidak mengandung garam", "Kb air berubah menjadi lebih kecil"],
-      "rubric": null,
+      "options": [
+        "tekanan atmosfer lebih rendah",
+        "air di dataran tinggi lebih dingin",
+        "gravitasi lebih kecil",
+        "air tidak mengandung garam",
+        "Kb air berubah menjadi lebih kecil"
+      ],
+      "answer": "A",
       "score": 1
     },
     {
-      "id": 8,
-      "type": "single_choice",
-      "question": "Perhatikan data penurunan titik beku larutan 0,1 m berikut.\n\n| Larutan | i | ΔTf (°C) |\n|---|---:|---:|\n| Glukosa | 1 | 0,186 |\n| Urea | 1 | 0,186 |\n| NaCl | 2 | 0,372 |\n| CaCl2 | 3 | 0,558 |\n\nLarutan yang memiliki titik beku paling rendah adalah …",
-      "options": ["glukosa", "urea", "NaCl", "CaCl2", "tidak dapat ditentukan"],
-      "rubric": null,
+      "no": 8,
+      "type": "pg",
+      "question": "Perhatikan data penurunan titik beku larutan 0,1 m berikut.<table style='width:100%;border-collapse:collapse;margin:10px 0;font-size:14px;'><thead><tr><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>Larutan</th><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>i</th><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>ΔT<sub>f</sub> (°C)</th></tr></thead><tbody><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>Glukosa</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>1</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>0,186</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>Urea</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>1</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>0,186</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>NaCl</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>2</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>0,372</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>CaCl<sub>2</sub></td><td style='border:1px solid #d1d5db;padding:6px 10px;'>3</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>0,558</td></tr></tbody></table>Larutan yang memiliki titik beku paling rendah adalah …",
+      "options": [
+        "glukosa",
+        "urea",
+        "NaCl",
+        "CaCl₂",
+        "tidak dapat ditentukan"
+      ],
+      "answer": "D",
       "score": 1
     },
     {
-      "id": 9,
-      "type": "single_choice",
-      "question": "Perhatikan data tekanan uap larutan 0,1 m pada suhu tertentu; P° air = 24 mmHg.\n\n| Larutan | Tekanan uap larutan (mmHg) |\n|---|---:|\n| Glukosa | 23,9569 |\n| Urea | 23,9569 |\n| NaCl | 23,9138 |\n| CaCl2 | 23,8707 |\n\nLarutan yang mengalami penurunan tekanan uap paling besar adalah …",
-      "options": ["glukosa", "urea", "NaCl", "CaCl2", "semua sama"],
-      "rubric": null,
+      "no": 9,
+      "type": "pg",
+      "question": "Perhatikan data tekanan uap larutan 0,1 m pada suhu tertentu; P° air = 24 mmHg.<table style='width:100%;border-collapse:collapse;margin:10px 0;font-size:14px;'><thead><tr><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>Larutan</th><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>Tekanan uap larutan (mmHg)</th></tr></thead><tbody><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>Glukosa</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>23,9569</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>Urea</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>23,9569</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>NaCl</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>23,9138</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>CaCl<sub>2</sub></td><td style='border:1px solid #d1d5db;padding:6px 10px;'>23,8707</td></tr></tbody></table>Larutan yang mengalami penurunan tekanan uap paling besar adalah …",
+      "options": [
+        "glukosa",
+        "urea",
+        "NaCl",
+        "CaCl₂",
+        "semua sama"
+      ],
+      "answer": "D",
       "score": 1
     },
     {
-      "id": 10,
-      "type": "single_choice",
+      "no": 10,
+      "type": "pg",
       "question": "Larutan berikut memiliki molalitas sama, yaitu 0,2 m. Larutan dengan titik didih paling tinggi adalah …",
-      "options": ["glukosa 0,2 m", "urea 0,2 m", "NaCl 0,2 m", "CaCl2 0,2 m", "semua sama"],
-      "rubric": null,
+      "options": [
+        "glukosa 0,2 m",
+        "urea 0,2 m",
+        "NaCl 0,2 m",
+        "CaCl₂ 0,2 m",
+        "semua sama"
+      ],
+      "answer": "D",
       "score": 1
     },
     {
-      "id": 11,
-      "type": "single_choice",
-      "question": "Bilangan oksidasi atom Mn dalam senyawa KMnO4 adalah …",
-      "options": ["+2", "+4", "+6", "+7", "+8"],
-      "rubric": null,
+      "no": 11,
+      "type": "pg",
+      "question": "Bilangan oksidasi atom Mn dalam senyawa KMnO<sub>4</sub> adalah …",
+      "options": [
+        "+2",
+        "+4",
+        "+6",
+        "+7",
+        "+8"
+      ],
+      "answer": "D",
       "score": 1
     },
     {
-      "id": 12,
-      "type": "single_choice",
-      "question": "Pada reaksi redoks: Zn + CuSO4 → ZnSO4 + Cu. Zat yang mengalami reduksi adalah …",
-      "options": ["Zn", "CuSO4", "ZnSO4", "Cu", "SO4^2-"],
-      "rubric": null,
+      "no": 12,
+      "type": "pg",
+      "question": "Pada reaksi redoks: Zn + CuSO<sub>4</sub> → ZnSO<sub>4</sub> + Cu. Zat yang mengalami reduksi adalah …",
+      "options": [
+        "Zn",
+        "CuSO₄",
+        "ZnSO₄",
+        "Cu",
+        "SO₄²⁻"
+      ],
+      "answer": "B",
       "score": 1
     },
     {
-      "id": 13,
-      "type": "single_choice",
+      "no": 13,
+      "type": "pg",
       "question": "Dalam sel volta, elektroda tempat terjadinya reaksi oksidasi disebut …",
-      "options": ["Katoda", "Anoda", "Jembatan garam", "Elektrolit", "Voltmeter"],
-      "rubric": null,
+      "options": [
+        "Katoda",
+        "Anoda",
+        "Jembatan garam",
+        "Elektrolit",
+        "Voltmeter"
+      ],
+      "answer": "B",
       "score": 1
     },
     {
-      "id": 14,
-      "type": "single_choice",
-      "question": "Diketahui potensial reduksi standar: E° Zn2+/Zn = -0,76 V dan E° Cu2+/Cu = +0,34 V. Potensial sel standar (E°sel) untuk sel volta Zn-Cu adalah …",
-      "options": ["-1,10 V", "-0,42 V", "+0,42 V", "+1,10 V", "+1,52 V"],
-      "rubric": null,
+      "no": 14,
+      "type": "pg",
+      "question": "Diketahui potensial reduksi standar: E° Zn<sup>2+</sup>/Zn = −0,76 V dan E° Cu<sup>2+</sup>/Cu = +0,34 V. Potensial sel standar (E°sel) untuk sel volta Zn-Cu adalah …",
+      "options": [
+        "−1,10 V",
+        "−0,42 V",
+        "+0,42 V",
+        "+1,10 V",
+        "+1,52 V"
+      ],
+      "answer": "D",
       "score": 1
     },
     {
-      "id": 15,
-      "type": "single_choice",
+      "no": 15,
+      "type": "pg",
       "question": "Pada elektrolisis larutan NaCl dengan elektroda inert, gas yang dihasilkan di katoda adalah …",
-      "options": ["Cl2", "O2", "H2", "Na", "NaOH"],
-      "rubric": null,
+      "options": [
+        "Cl₂",
+        "O₂",
+        "H₂",
+        "Na",
+        "NaOH"
+      ],
+      "answer": "C",
       "score": 1
     },
     {
-      "id": 16,
-      "type": "single_choice",
-      "question": "Arus listrik sebesar 9.650 Coulomb dialirkan ke dalam larutan AgNO3. Massa perak (Ag, Ar=108) yang mengendap di katoda adalah … (1 F = 96.500 C)",
-      "options": ["1,08 gram", "5,40 gram", "10,8 gram", "21,6 gram", "54,0 gram"],
-      "rubric": null,
+      "no": 16,
+      "type": "pg",
+      "question": "Arus listrik sebesar 9.650 Coulomb dialirkan ke dalam larutan AgNO<sub>3</sub>. Massa perak (Ag, Ar = 108) yang mengendap di katoda adalah … (1 F = 96.500 C)",
+      "options": [
+        "1,08 gram",
+        "5,40 gram",
+        "10,8 gram",
+        "21,6 gram",
+        "54,0 gram"
+      ],
+      "answer": "C",
       "score": 1
     },
     {
-      "id": 17,
-      "type": "single_choice",
+      "no": 17,
+      "type": "pg",
       "question": "Proses perkaratan besi (korosi) dapat dipercepat jika besi berada di lingkungan …",
-      "options": ["Kering dan bersih", "Lembap dan mengandung elektrolit", "Terendam dalam minyak", "Dialiri arus listrik searah", "Dilapisi cat tebal"],
-      "rubric": null,
+      "options": [
+        "Kering dan bersih",
+        "Lembap dan mengandung elektrolit",
+        "Terendam dalam minyak",
+        "Dialiri arus listrik searah",
+        "Dilapisi cat tebal"
+      ],
+      "answer": "B",
       "score": 1
     },
     {
-      "id": 18,
-      "type": "single_choice",
-      "question": "Perhatikan data potensial reduksi standar berikut.\n\n| Logam | E° (Volt) |\n|---|---|\n| P | -0,44 |\n| Q | +0,34 |\n| R | -1,66 |\n| S | +0,80 |\n\nReaksi sel yang berlangsung spontan adalah …",
-      "options": ["R + P2+ → R2+ + P", "P + Q2+ → P2+ + Q", "S + P2+ → S2+ + P", "Q + R2+ → Q2+ + R", "P + S2+ → P2+ + S"],
-      "rubric": null,
+      "no": 18,
+      "type": "pg",
+      "question": "Perhatikan data potensial reduksi standar berikut.<table style='width:100%;border-collapse:collapse;margin:10px 0;font-size:14px;'><thead><tr><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>Logam</th><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>E° (Volt)</th></tr></thead><tbody><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>P</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>−0,44</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>Q</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>+0,34</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>R</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>−1,66</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>S</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>+0,80</td></tr></tbody></table>Reaksi sel yang berlangsung spontan adalah …",
+      "options": [
+        "R + P²⁺ → R²⁺ + P",
+        "P + Q²⁺ → P²⁺ + Q",
+        "S + P²⁺ → S²⁺ + P",
+        "Q + R²⁺ → Q²⁺ + R",
+        "P + S²⁺ → P²⁺ + S"
+      ],
+      "answer": "A",
       "score": 1
     },
     {
-      "id": 19,
-      "type": "single_choice",
-      "question": "Perhatikan diagram sel volta berikut: Elektroda Zn dicelupkan dalam larutan ZnSO4 dan elektroda Cu dicelupkan dalam larutan CuSO4, dihubungkan oleh jembatan garam. Notasi sel yang tepat adalah …",
-      "options": ["Cu | Cu2+ || Zn2+ | Zn", "Zn | Zn2+ || Cu2+ | Cu", "Zn2+ | Zn || Cu | Cu2+", "Cu2+ | Cu || Zn | Zn2+", "Zn | Cu || Zn2+ | Cu2+"],
-      "rubric": null,
+      "no": 19,
+      "type": "pg",
+      "question": "Perhatikan diagram sel volta berikut: Elektroda Zn dicelupkan dalam larutan ZnSO<sub>4</sub> dan elektroda Cu dicelupkan dalam larutan CuSO<sub>4</sub>, dihubungkan oleh jembatan garam. Notasi sel yang tepat adalah …",
+      "options": [
+        "Cu | Cu²⁺ || Zn²⁺ | Zn",
+        "Zn | Zn²⁺ || Cu²⁺ | Cu",
+        "Zn²⁺ | Zn || Cu | Cu²⁺",
+        "Cu²⁺ | Cu || Zn | Zn²⁺",
+        "Zn | Cu || Zn²⁺ | Cu²⁺"
+      ],
+      "answer": "B",
       "score": 1
     },
     {
-      "id": 20,
-      "type": "single_choice",
+      "no": 20,
+      "type": "pg",
       "question": "Untuk mencegah korosi pada pipa besi yang ditanam di dalam tanah, teknik proteksi katodik dilakukan dengan cara …",
-      "options": ["Melapisi pipa dengan cat", "Menempelkan logam Mg pada pipa besi", "Menghubungkan pipa dengan logam Cu", "Membuat pipa dari baja tahan karat (stainless steel)", "Mengalirkan arus listrik bolak-balik"],
-      "rubric": null,
+      "options": [
+        "Melapisi pipa dengan cat",
+        "Menempelkan logam Mg pada pipa besi",
+        "Menghubungkan pipa dengan logam Cu",
+        "Membuat pipa dari baja tahan karat (stainless steel)",
+        "Mengalirkan arus listrik bolak-balik"
+      ],
+      "answer": "B",
       "score": 1
     },
     {
-      "id": 21,
-      "type": "single_choice",
+      "no": 21,
+      "type": "pg",
       "question": "Gugus fungsi yang terdapat pada senyawa aldehida adalah …",
-      "options": ["-OH", "-O-", "-CHO", "-CO-", "-COOH"],
-      "rubric": null,
+      "options": [
+        "-OH",
+        "-O-",
+        "-CHO",
+        "-CO-",
+        "-COOH"
+      ],
+      "answer": "C",
       "score": 1
     },
     {
-      "id": 22,
-      "type": "single_choice",
-      "question": "Nama IUPAC untuk senyawa CH3-CH(CH3)-CH2-CHO adalah …",
-      "options": ["3-metilbutanal", "2-metilbutanal", "3-metil-1-butanol", "isopentanal", "pentanal"],
-      "rubric": null,
+      "no": 22,
+      "type": "pg",
+      "question": "Nama IUPAC untuk senyawa CH<sub>3</sub>-CH(CH<sub>3</sub>)-CH<sub>2</sub>-CHO adalah …",
+      "options": [
+        "3-metilbutanal",
+        "2-metilbutanal",
+        "3-metil-1-butanol",
+        "isopentanal",
+        "pentanal"
+      ],
+      "answer": "A",
       "score": 1
     },
     {
-      "id": 23,
-      "type": "single_choice",
-      "question": "Nama IUPAC untuk senyawa CH3-CO-CH2-CH2-CH3 adalah …",
-      "options": ["2-pentanon", "3-pentanon", "metil propil keton", "2-metilbutanal", "pentanal"],
-      "rubric": null,
+      "no": 23,
+      "type": "pg",
+      "question": "Nama IUPAC untuk senyawa CH<sub>3</sub>-CO-CH<sub>2</sub>-CH<sub>2</sub>-CH<sub>3</sub> adalah …",
+      "options": [
+        "2-pentanon",
+        "3-pentanon",
+        "metil propil keton",
+        "2-metilbutanal",
+        "pentanal"
+      ],
+      "answer": "A",
       "score": 1
     },
     {
-      "id": 24,
-      "type": "single_choice",
-      "question": "Senyawa dengan rumus molekul C4H8O memiliki dua isomer fungsi, yaitu aldehida dan keton. Jumlah isomer aldehida yang mungkin adalah …",
-      "options": ["1", "2", "3", "4", "5"],
-      "rubric": null,
+      "no": 24,
+      "type": "pg",
+      "question": "Senyawa dengan rumus molekul C<sub>4</sub>H<sub>8</sub>O memiliki dua isomer fungsi, yaitu aldehida dan keton. Jumlah isomer aldehida yang mungkin adalah …",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": "B",
       "score": 1
     },
     {
-      "id": 25,
-      "type": "single_choice",
+      "no": 25,
+      "type": "pg",
       "question": "Hasil oksidasi dari senyawa aldehida (R-CHO) adalah …",
-      "options": ["Alkohol primer", "Alkohol sekunder", "Asam karboksilat", "Keton", "Alkana"],
-      "rubric": null,
+      "options": [
+        "Alkohol primer",
+        "Alkohol sekunder",
+        "Asam karboksilat",
+        "Keton",
+        "Alkana"
+      ],
+      "answer": "C",
       "score": 1
     },
     {
-      "id": 26,
-      "type": "single_choice",
+      "no": 26,
+      "type": "pg",
       "question": "Pereaksi yang dapat digunakan untuk membedakan aldehida dan keton adalah …",
-      "options": ["Larutan NaOH", "Larutan HCl", "Pereaksi Tollens dan Fehling", "Air bromin", "Larutan KMnO4"],
-      "rubric": null,
+      "options": [
+        "Larutan NaOH",
+        "Larutan HCl",
+        "Pereaksi Tollens dan Fehling",
+        "Air bromin",
+        "Larutan KMnO₄"
+      ],
+      "answer": "C",
       "score": 1
     },
     {
-      "id": 27,
-      "type": "single_choice",
+      "no": 27,
+      "type": "pg",
       "question": "Suatu senyawa memberikan hasil positif pada uji Iodoform (menghasilkan endapan kuning). Senyawa tersebut kemungkinan besar adalah …",
-      "options": ["Formaldehida", "Asetaldehida", "Aseton", "Asam asetat", "Etanol"],
-      "rubric": null,
+      "options": [
+        "Formaldehida",
+        "Asetaldehida",
+        "Aseton",
+        "Asam asetat",
+        "Etanol"
+      ],
+      "answer": "C",
       "score": 1
     },
     {
-      "id": 28,
-      "type": "single_choice",
-      "question": "Perhatikan tabel hasil uji sampel berikut.\n\n| Sampel | Uji Tollens | Uji Fehling | Uji Iodoform |\n|---|---|---|---|\n| P | + (cermin perak) | + (endapan merah) | - |\n| Q | - | - | + (endapan kuning) |\n| R | - | - | - |\n\nKesimpulan yang tepat untuk sampel P dan Q secara berurutan adalah …",
-      "options": ["Aldehida dan Keton metil", "Keton dan Aldehida", "Asam karboksilat dan Aldehida", "Aldehida dan Alkohol primer", "Keton metil dan Aldehida"],
-      "rubric": null,
+      "no": 28,
+      "type": "pg",
+      "question": "Perhatikan tabel hasil uji sampel berikut.<table style='width:100%;border-collapse:collapse;margin:10px 0;font-size:14px;'><thead><tr><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>Sampel</th><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>Uji Tollens</th><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>Uji Fehling</th><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>Uji Iodoform</th></tr></thead><tbody><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>P</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>+ (cermin perak)</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>+ (endapan merah)</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>−</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>Q</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>−</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>−</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>+ (endapan kuning)</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>R</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>−</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>−</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>−</td></tr></tbody></table>Kesimpulan yang tepat untuk sampel P dan Q secara berurutan adalah …",
+      "options": [
+        "Aldehida dan Keton metil",
+        "Keton dan Aldehida",
+        "Asam karboksilat dan Aldehida",
+        "Aldehida dan Alkohol primer",
+        "Keton metil dan Aldehida"
+      ],
+      "answer": "A",
       "score": 1
     },
     {
-      "id": 29,
-      "type": "single_choice",
+      "no": 29,
+      "type": "pg",
       "question": "Reaksi adisi nukleofilik pada senyawa karbonil (aldehida/keton) dengan HCN akan menghasilkan …",
-      "options": ["Alkohol", "Sianohidrin", "Asam karboksilat", "Ester", "Amida"],
-      "rubric": null,
+      "options": [
+        "Alkohol",
+        "Sianohidrin",
+        "Asam karboksilat",
+        "Ester",
+        "Amida"
+      ],
+      "answer": "B",
       "score": 1
     },
     {
-      "id": 30,
-      "type": "single_choice",
+      "no": 30,
+      "type": "pg",
       "question": "Senyawa formaldehida (formalin) banyak disalahgunakan sebagai pengawet makanan. Dampak negatif penggunaan formalin bagi kesehatan adalah …",
-      "options": ["Menurunkan tekanan darah", "Menyebabkan kerusakan organ dan bersifat karsinogenik", "Membantu pencernaan", "Menambah nilai gizi makanan", "Tidak memiliki dampak berbahaya"],
-      "rubric": null,
+      "options": [
+        "Menurunkan tekanan darah",
+        "Menyebabkan kerusakan organ dan bersifat karsinogenik",
+        "Membantu pencernaan",
+        "Menambah nilai gizi makanan",
+        "Tidak memiliki dampak berbahaya"
+      ],
+      "answer": "B",
       "score": 1
     },
     {
-      "id": 31,
-      "type": "multiple_choice",
+      "no": 31,
+      "type": "mcma",
       "question": "Pilih semua pernyataan yang benar tentang sifat koligatif larutan.",
-      "options": ["Bergantung pada jumlah partikel zat terlarut", "Pada molalitas sama, elektrolit umumnya memberi efek lebih besar daripada non-elektrolit", "Bergantung pada jenis/warna zat terlarut", "Untuk elektrolit perlu memperhitungkan faktor Van’t Hoff", "Hanya berlaku untuk zat terlarut yang mudah menguap"],
-      "rubric": null,
+      "options": [
+        "Bergantung pada jumlah partikel zat terlarut",
+        "Pada molalitas sama, elektrolit umumnya memberi efek lebih besar daripada non-elektrolit",
+        "Bergantung pada jenis/warna zat terlarut",
+        "Untuk elektrolit perlu memperhitungkan faktor Van’t Hoff",
+        "Hanya berlaku untuk zat terlarut yang mudah menguap"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
       "score": 2
     },
     {
-      "id": 32,
-      "type": "multiple_choice",
+      "no": 32,
+      "type": "mcma",
       "question": "Pilih semua rumus yang benar untuk larutan elektrolit.",
-      "options": ["ΔP = P° × Xt", "ΔP = P° × Xt × i", "ΔTb = Kb × m × i", "ΔTf = Kf × m", "Tf larutan = Tf° − ΔTf"],
-      "rubric": null,
+      "options": [
+        "ΔP = P° × Xt",
+        "ΔP = P° × Xt × i",
+        "ΔTb = Kb × m × i",
+        "ΔTf = Kf × m",
+        "Tf larutan = Tf° − ΔTf"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "E"
+      ],
       "score": 2
     },
     {
-      "id": 33,
-      "type": "multiple_choice",
+      "no": 33,
+      "type": "mcma",
       "question": "Pilih semua pernyataan yang benar tentang pengawetan ikan dengan garam dibandingkan gula pada kondisi yang setara.",
-      "options": ["NaCl terionisasi sehingga i > 1", "Pada molalitas sama, NaCl menghasilkan lebih banyak partikel", "Gula memiliki i = 2", "Semakin banyak partikel terlarut, tekanan uap makin rendah", "Pengawetan tidak berkaitan dengan sifat koligatif"],
-      "rubric": null,
+      "options": [
+        "NaCl terionisasi sehingga i > 1",
+        "Pada molalitas sama, NaCl menghasilkan lebih banyak partikel",
+        "Gula memiliki i = 2",
+        "Semakin banyak partikel terlarut, tekanan uap makin rendah",
+        "Pengawetan tidak berkaitan dengan sifat koligatif"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
       "score": 2
     },
     {
-      "id": 34,
-      "type": "multiple_choice",
-      "question": "Perhatikan data berikut.\n\n| Larutan | Molalitas | i |\n|---|---:|---:|\n| A glukosa | 0,1 m | 1 |\n| B NaCl | 0,1 m | 2 |\n| C CaCl2 | 0,1 m | 3 |\n| D urea | 0,2 m | 1 |\n\nPilih semua kesimpulan yang benar berdasarkan data di atas.",
-      "options": ["Larutan C memiliki titik didih tertinggi", "Larutan A memiliki titik beku paling tinggi", "Larutan B dan D memiliki efek koligatif yang sama", "Larutan C memiliki tekanan uap paling rendah", "Larutan D memiliki titik didih lebih tinggi dari A"],
-      "rubric": null,
+      "no": 34,
+      "type": "mcma",
+      "question": "Perhatikan data berikut.<table style='width:100%;border-collapse:collapse;margin:10px 0;font-size:14px;'><thead><tr><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>Larutan</th><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>Molalitas</th><th style='border:1px solid #d1d5db;padding:6px 10px;background:#f3f4f6;text-align:left;'>i</th></tr></thead><tbody><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>A (glukosa)</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>0,1 m</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>1</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>B (NaCl)</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>0,1 m</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>2</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>C (CaCl<sub>2</sub>)</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>0,1 m</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>3</td></tr><tr><td style='border:1px solid #d1d5db;padding:6px 10px;'>D (urea)</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>0,2 m</td><td style='border:1px solid #d1d5db;padding:6px 10px;'>1</td></tr></tbody></table>Pilih semua kesimpulan yang benar berdasarkan data di atas.",
+      "options": [
+        "Larutan C memiliki titik didih tertinggi",
+        "Larutan A memiliki titik beku paling tinggi",
+        "Larutan B dan D memiliki efek koligatif yang sama",
+        "Larutan C memiliki tekanan uap paling rendah",
+        "Larutan D memiliki titik didih lebih tinggi dari A"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
       "score": 2
     },
     {
-      "id": 35,
-      "type": "multiple_choice",
+      "no": 35,
+      "type": "mcma",
       "question": "Pilih semua pernyataan yang benar mengenai ciri-ciri reaksi oksidasi dan reduksi.",
-      "options": ["Oksidasi adalah reaksi pelepasan elektron", "Reduksi adalah reaksi penurunan bilangan oksidasi", "Oksidator adalah zat yang mengalami oksidasi", "Reduktor adalah zat yang mengalami oksidasi", "Reduksi adalah reaksi pengikatan oksigen"],
-      "rubric": null,
+      "options": [
+        "Oksidasi adalah reaksi pelepasan elektron",
+        "Reduksi adalah reaksi penurunan bilangan oksidasi",
+        "Oksidator adalah zat yang mengalami oksidasi",
+        "Reduktor adalah zat yang mengalami oksidasi",
+        "Reduksi adalah reaksi pengikatan oksigen"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
       "score": 2
     },
     {
-      "id": 36,
-      "type": "multiple_choice",
+      "no": 36,
+      "type": "mcma",
       "question": "Pilih semua komponen yang terdapat dalam sel volta beserta fungsinya yang benar.",
-      "options": ["Anoda: tempat terjadinya oksidasi", "Katoda: tempat terjadinya reduksi", "Jembatan garam: menjaga kestabilan muatan listrik larutan", "Voltmeter: mengukur beda potensial sel", "Elektron mengalir dari katoda ke anoda melalui kawat"],
-      "rubric": null,
+      "options": [
+        "Anoda: tempat terjadinya oksidasi",
+        "Katoda: tempat terjadinya reduksi",
+        "Jembatan garam: menjaga kestabilan muatan listrik larutan",
+        "Voltmeter: mengukur beda potensial sel",
+        "Elektron mengalir dari katoda ke anoda melalui kawat"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
       "score": 2
     },
     {
-      "id": 37,
-      "type": "multiple_choice",
-      "question": "Pilih semua pernyataan yang benar tentang elektrolisis larutan CuSO4 dengan elektroda inert (C).",
-      "options": ["Di katoda terbentuk endapan Cu", "Di anoda terbentuk gas O2", "Di anoda terbentuk gas H2", "Reaksi di katoda: Cu2+ + 2e- → Cu", "Reaksi di anoda: 2H2O → O2 + 4H+ + 4e-"],
-      "rubric": null,
+      "no": 37,
+      "type": "mcma",
+      "question": "Pilih semua pernyataan yang benar tentang elektrolisis larutan CuSO<sub>4</sub> dengan elektroda inert (C).",
+      "options": [
+        "Di katoda terbentuk endapan Cu",
+        "Di anoda terbentuk gas O₂",
+        "Di anoda terbentuk gas H₂",
+        "Reaksi di katoda: Cu²⁺ + 2e⁻ → Cu",
+        "Reaksi di anoda: 2H₂O → O₂ + 4H⁺ + 4e⁻"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
       "score": 2
     },
     {
-      "id": 38,
-      "type": "multiple_choice",
+      "no": 38,
+      "type": "mcma",
       "question": "Berdasarkan deret Volta: K, Ba, Ca, Na, Mg, Al, Mn, Zn, Cr, Fe, Cd, Co, Ni, Sn, Pb, H, Cu, Hg, Ag, Pt, Au. Pilih semua pernyataan yang benar.",
-      "options": ["Logam Zn dapat mendesak logam Cu dari larutannya", "Logam Ag dapat mendesak logam Na dari larutannya", "Logam di sebelah kiri H dapat bereaksi dengan asam encer menghasilkan H2", "Logam Au merupakan reduktor paling kuat", "Logam Mg dapat mendesak logam Al dari larutannya"],
-      "rubric": null,
+      "options": [
+        "Logam Zn dapat mendesak logam Cu dari larutannya",
+        "Logam Ag dapat mendesak logam Na dari larutannya",
+        "Logam di sebelah kiri H dapat bereaksi dengan asam encer menghasilkan H₂",
+        "Logam Au merupakan reduktor paling kuat",
+        "Logam Mg dapat mendesak logam Al dari larutannya"
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
       "score": 2
     },
     {
-      "id": 39,
-      "type": "multiple_choice",
+      "no": 39,
+      "type": "mcma",
       "question": "Pilih semua aplikasi dari proses elektrolisis dalam kehidupan sehari-hari.",
-      "options": ["Penyepuhan logam (electroplating)", "Pemurnian logam tembaga", "Pembuatan gas hidrogen dan oksigen", "Pengisian aki (baterai) kendaraan", "Pembuatan cermin dari perak"],
-      "rubric": null,
+      "options": [
+        "Penyepuhan logam (electroplating)",
+        "Pemurnian logam tembaga",
+        "Pembuatan gas hidrogen dan oksigen",
+        "Pengisian aki (baterai) kendaraan",
+        "Pembuatan cermin dari perak"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
       "score": 2
     },
     {
-      "id": 40,
-      "type": "multiple_choice",
+      "no": 40,
+      "type": "mcma",
       "question": "Pilih semua pasangan senyawa berikut yang merupakan isomer fungsi.",
-      "options": ["Propanal dan Propanon", "Butanal dan 2-Butanon", "Etanol dan Dimetil eter", "Asam asetat dan Metil format", "1-Butanol dan 2-Butanol"],
-      "rubric": null,
+      "options": [
+        "Propanal dan Propanon",
+        "Butanal dan 2-Butanon",
+        "Etanol dan Dimetil eter",
+        "Asam asetat dan Metil format",
+        "1-Butanol dan 2-Butanol"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
       "score": 2
     },
     {
-      "id": 41,
-      "type": "multiple_choice",
+      "no": 41,
+      "type": "mcma",
       "question": "Pilih semua pernyataan yang benar tentang sifat fisika aldehida dan keton.",
-      "options": ["Titik didihnya lebih tinggi daripada alkana dengan Mr yang setara", "Titik didihnya lebih rendah daripada alkohol dengan Mr yang setara", "Aldehida dan keton suku rendah larut dalam air", "Senyawa karbonil tidak dapat membentuk ikatan hidrogen antarmolekul", "Semua aldehida berwujud gas pada suhu kamar"],
-      "rubric": null,
+      "options": [
+        "Titik didihnya lebih tinggi daripada alkana dengan Mr yang setara",
+        "Titik didihnya lebih rendah daripada alkohol dengan Mr yang setara",
+        "Aldehida dan keton suku rendah larut dalam air",
+        "Senyawa karbonil tidak dapat membentuk ikatan hidrogen antarmolekul",
+        "Semua aldehida berwujud gas pada suhu kamar"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
       "score": 2
     },
     {
-      "id": 42,
-      "type": "multiple_choice",
+      "no": 42,
+      "type": "mcma",
       "question": "Pilih semua reaksi yang dapat menghasilkan senyawa aldehida.",
-      "options": ["Oksidasi alkohol primer", "Oksidasi alkohol sekunder", "Reduksi asam karboksilat", "Adisi H2 pada keton", "Oksidasi alkohol tersier"],
-      "rubric": null,
+      "options": [
+        "Oksidasi alkohol primer",
+        "Oksidasi alkohol sekunder",
+        "Reduksi asam karboksilat",
+        "Adisi H₂ pada keton",
+        "Oksidasi alkohol tersier"
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
       "score": 2
     },
     {
-      "id": 43,
-      "type": "multiple_choice",
+      "no": 43,
+      "type": "mcma",
       "question": "Pilih semua ciri-ciri hasil uji positif aldehida dengan pereaksi Tollens dan Fehling.",
-      "options": ["Tollens menghasilkan endapan cermin perak (Ag)", "Fehling menghasilkan endapan merah bata (Cu2O)", "Tollens menghasilkan gelembung gas", "Fehling menghasilkan larutan biru tua", "Keduanya melibatkan reaksi oksidasi aldehida menjadi asam karboksilat"],
-      "rubric": null,
+      "options": [
+        "Tollens menghasilkan endapan cermin perak (Ag)",
+        "Fehling menghasilkan endapan merah bata (Cu₂O)",
+        "Tollens menghasilkan gelembung gas",
+        "Fehling menghasilkan larutan biru tua",
+        "Keduanya melibatkan reaksi oksidasi aldehida menjadi asam karboksilat"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "E"
+      ],
       "score": 2
     },
     {
-      "id": 44,
-      "type": "multiple_choice",
-      "question": "Perhatikan data sifat fisik dan hasil reaksi senyawa C5H10O berikut.\n1) Berwujud cair pada suhu ruang.\n2) Tidak memberi hasil positif pada uji Tollens dan Fehling.\n3) Memberi hasil positif pada uji Iodoform.\n4) Dapat dioksidasi menjadi asam karboksilat.\n\nPilih semua pernyataan yang benar berdasarkan data tersebut.",
-      "options": ["Senyawa tersebut adalah sebuah keton", "Senyawa tersebut memiliki gugus metil keton", "Senyawa tersebut adalah aldehida", "Senyawa tersebut adalah 2-pentanon", "Senyawa tersebut adalah 3-pentanon"],
-      "rubric": null,
+      "no": 44,
+      "type": "mcma",
+      "question": "Perhatikan data sifat fisik dan hasil reaksi senyawa C<sub>5</sub>H<sub>10</sub>O berikut:<br>• Berwujud cair pada suhu ruang.<br>• Tidak memberi hasil positif pada uji Tollens dan Fehling.<br>• Memberi hasil positif pada uji Iodoform.<br>• Dapat dioksidasi menjadi asam karboksilat.<br><br>Pilih semua pernyataan yang benar berdasarkan data tersebut.",
+      "options": [
+        "Senyawa tersebut adalah sebuah keton",
+        "Senyawa tersebut memiliki gugus metil keton",
+        "Senyawa tersebut adalah aldehida",
+        "Senyawa tersebut adalah 2-pentanon",
+        "Senyawa tersebut adalah 3-pentanon"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
       "score": 2
     },
     {
-      "id": 45,
-      "type": "multiple_choice",
-      "question": "Suatu senyawa X (C4H8O) dioksidasi menghasilkan senyawa Y yang bersifat asam dan dapat memerahkan lakmus. Senyawa X juga memberi hasil positif pada uji Tollens. Pilih semua pernyataan yang benar tentang senyawa X dan Y.",
-      "options": ["Senyawa X adalah aldehida", "Senyawa Y adalah asam karboksilat", "Senyawa X kemungkinan adalah butanal", "Senyawa Y kemungkinan adalah asam butanoat", "Senyawa X adalah keton"],
-      "rubric": null,
+      "no": 45,
+      "type": "mcma",
+      "question": "Suatu senyawa X (C<sub>4</sub>H<sub>8</sub>O) dioksidasi menghasilkan senyawa Y yang bersifat asam dan dapat memerahkan lakmus. Senyawa X juga memberi hasil positif pada uji Tollens. Pilih semua pernyataan yang benar tentang senyawa X dan Y.",
+      "options": [
+        "Senyawa X adalah aldehida",
+        "Senyawa Y adalah asam karboksilat",
+        "Senyawa X kemungkinan adalah butanal",
+        "Senyawa Y kemungkinan adalah asam butanoat",
+        "Senyawa X adalah keton"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
       "score": 2
     },
     {
-      "id": 46,
-      "type": "essay",
-      "question": "Sebanyak 58,5 gram NaCl (Mr=58,5) dilarutkan dalam 500 gram air. Tekanan uap air murni pada suhu tersebut 24 mmHg dan NaCl dianggap terionisasi sempurna (i=2).\nHitunglah:\na. molalitas larutan,\nb. fraksi mol NaCl,\nc. penurunan tekanan uap larutan,\nd. tekanan uap larutan.\ne. Jelaskan mengapa pada molalitas sama larutan NaCl menghasilkan penurunan tekanan uap lebih besar daripada larutan gula.",
-      "rubric": "a. Mol NaCl = 58,5/58,5 = 1 mol; molalitas = 1 mol / 0,5 kg = 2 m.\nb. Mol air = 500/18 = 27,78 mol; Xt = 1/(1+27,78) ≈ 0,0347.\nc. ΔP = P° × Xt × i = 24 × 0,0347 × 2 ≈ 1,67 mmHg.\nd. P = P° − ΔP = 24 − 1,67 = 22,33 mmHg.\ne. NaCl terionisasi menjadi 2 ion (i=2) sehingga jumlah partikel efektif lebih banyak; akibatnya penurunan tekanan uap lebih besar daripada gula (i=1).",
+      "no": 46,
+      "type": "uraian",
+      "question": "Sebanyak 58,5 gram NaCl (Mr = 58,5) dilarutkan dalam 500 gram air. Tekanan uap air murni pada suhu tersebut 24 mmHg dan NaCl dianggap terionisasi sempurna (i = 2). Hitunglah:<br>a. molalitas larutan,<br>b. fraksi mol NaCl,<br>c. penurunan tekanan uap larutan.",
+      "answer": "a. m = (58,5/58,5) / 0,5 kg = 2 m; b. n NaCl = 1 mol, n air = 500/18 = 27,78 mol, Xt (dengan i=2) = (1×2)/(1×2 + 27,78) = 0,067 (atau tanpa i = 0,0347); c. ΔP = P° × Xt = 24 × 0,067 = 1,61 mmHg (atau pendekatan ΔP = P° × Xt × i = 1,67 mmHg).",
       "score": 8
     },
     {
-      "id": 47,
-      "type": "essay",
-      "question": "Diketahui data potensial reduksi standar berikut:\nE° Cu2+/Cu = +0,34 V\nE° Zn2+/Zn = -0,76 V\nE° Ag+/Ag = +0,80 V\n\nBerdasarkan data di atas:\na. Tentukan sel volta yang menghasilkan potensial sel paling besar dan hitunglah E°sel-nya!\nb. Tuliskan notasi sel dan persamaan reaksi selnya!\nc. Jelaskan mengapa logam Zn tidak dapat mendesak logam Ag dari larutannya.",
-      "rubric": "a. Sel volta dengan E° terbesar adalah Zn dan Ag. E°sel = E°katoda - E°anoda = 0,80 - (-0,76) = +1,56 V.\nb. Notasi sel: Zn | Zn2+ || Ag+ | Ag. Reaksi sel: Zn + 2Ag+ → Zn2+ + 2Ag.\nc. Pernyataan salah, logam Zn DAPAT mendesak Ag karena E° Zn lebih negatif daripada Ag, sehingga Zn bertindak sebagai reduktor yang lebih kuat.",
+      "no": 47,
+      "type": "uraian",
+      "question": "Diketahui data potensial reduksi standar berikut:<br>E° Cu<sup>2+</sup>/Cu = +0,34 V<br>E° Zn<sup>2+</sup>/Zn = −0,76 V<br>E° Ag<sup>+</sup>/Ag = +0,80 V<br><br>Berdasarkan data di atas:<br>a. Tentukan sel volta yang menghasilkan potensial sel paling besar dan hitunglah E°sel-nya!<br>b. Tuliskan notasi sel dan persamaan reaksi selnya!",
+      "answer": "a. Sel volta Zn-Ag (Zn sebagai anoda, Ag sebagai katoda). E°sel = +0,80 − (−0,76) = +1,56 V. b. Notasi sel: Zn | Zn²⁺ || Ag⁺ | Ag. Persamaan reaksi: Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + 2Ag(s).",
       "score": 8
     },
     {
-      "id": 48,
-      "type": "essay",
-      "question": "Arus listrik sebesar 19.300 Coulomb dialirkan ke dalam larutan CuSO4 menggunakan elektroda karbon (inert). (Ar Cu = 63,5; 1 F = 96.500 C).\na. Tuliskan reaksi yang terjadi di katoda dan anoda!\nb. Hitunglah massa tembaga (Cu) yang mengendap di katoda!\nc. Hitunglah volume gas oksigen yang dihasilkan di anoda pada keadaan standar (STP) jika diketahui volume molar gas = 22,4 L/mol.",
-      "rubric": "a. Katoda: Cu2+ + 2e- → Cu. Anoda: 2H2O → O2 + 4H+ + 4e-.\nb. mol e- = 19.300 / 96.500 = 0,2 mol. mol Cu = 0,1 mol. Massa Cu = 0,1 × 63,5 = 6,35 gram.\nc. mol O2 = 0,2 mol e- / 4 = 0,05 mol. Volume O2 = 0,05 × 22,4 = 1,12 Liter.",
+      "no": 48,
+      "type": "uraian",
+      "question": "Arus listrik sebesar 19.300 Coulomb dialirkan ke dalam larutan CuSO<sub>4</sub> menggunakan elektroda karbon (inert). (Ar Cu = 63,5; 1 F = 96.500 C).<br>a. Tuliskan reaksi yang terjadi di katoda dan anoda!<br>b. Hitunglah massa tembaga (Cu) yang mengendap di katoda!",
+      "answer": "a. Katoda: Cu²⁺(aq) + 2e⁻ → Cu(s); Anoda: 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻. b. F = 19.300 / 96.500 = 0,2 F. Massa Cu = (63,5 / 2) × 0,2 = 6,35 gram.",
       "score": 8
     },
     {
-      "id": 49,
-      "type": "essay",
-      "question": "Suatu senyawa karbon dengan rumus molekul C4H8O memiliki sifat sebagai berikut:\n1) Berwujud cair pada suhu ruang.\n2) Tidak dapat bereaksi dengan pereaksi Tollens maupun Fehling.\n3) Dapat bereaksi dengan HCN membentuk sianohidrin.\n4) Hasil oksidasi kuat tidak menghasilkan asam karboksilat.\n\nBerdasarkan data tersebut:\na. Tentukan gugus fungsi senyawa tersebut dan jelaskan alasannya.\nb. Gambarkan struktur dan tuliskan nama IUPAC dari senyawa yang paling mungkin.\nc. Tuliskan persamaan reaksi senyawa tersebut dengan HCN.",
-      "rubric": "a. Gugus fungsi keton. Alasan: tidak bereaksi dengan Tollens/Fehling (bukan aldehida) dan hasil oksidasi kuat tidak menghasilkan asam karboksilat.\nb. Struktur: CH3-CO-CH2-CH3 (2-butanon).\nc. CH3-CO-CH2-CH3 + HCN → CH3-C(OH)(CN)-CH2-CH3.",
+      "no": 49,
+      "type": "uraian",
+      "question": "Suatu senyawa karbon dengan rumus molekul C<sub>4</sub>H<sub>8</sub>O memiliki sifat sebagai berikut:<br>• Berwujud cair pada suhu ruang.<br>• Tidak dapat bereaksi dengan pereaksi Tollens maupun Fehling.<br>• Dapat bereaksi dengan HCN membentuk sianohidrin.<br>• Hasil oksidasi kuat tidak menghasilkan asam karboksilat.<br><br>Berdasarkan data tersebut:<br>a. Tentukan gugus fungsi senyawa tersebut dan jelaskan alasannya.<br>b. Gambarkan struktur dan tuliskan nama IUPAC dari senyawa yang paling mungkin.",
+      "answer": "a. Gugus fungsi keton (-CO-), karena memiliki gugus karbonil (bereaksi dengan HCN membentuk sianohidrin) tetapi tidak dapat mereduksi pereaksi Tollens/Fehling dan tidak mudah dioksidasi menjadi asam karboksilat. b. Struktur: CH₃-CO-CH₂-CH₃, Nama IUPAC: 2-butanon (butanon).",
       "score": 8
     },
     {
-      "id": 50,
-      "type": "essay",
-      "question": "Aldehida dapat disintesis melalui oksidasi alkohol primer. Seorang siswa melakukan percobaan oksidasi 1-propanol menggunakan K2Cr2O7 dalam suasana asam.\na. Tuliskan struktur dan nama IUPAC dari aldehida yang dihasilkan!\nb. Tuliskan persamaan reaksi oksidasi tersebut (setarakan)!\nc. Jika aldehida hasil reaksi diuji dengan pereaksi Fehling, jelaskan perubahan yang akan teramati dan tuliskan reaksi yang terjadi secara umum.",
-      "rubric": "a. Propanal (CH3-CH2-CHO).\nb. 3CH3-CH2-CH2-OH + K2Cr2O7 + 4H2SO4 → 3CH3-CH2-CHO + K2SO4 + Cr2(SO4)3 + 7H2O.\nc. Terbentuk endapan merah bata (Cu2O). Reaksi: R-CHO + 2Cu2+ + 5OH- → R-COO- + Cu2O + 3H2O.",
+      "no": 50,
+      "type": "uraian",
+      "question": "Aldehida dapat disintesis melalui oksidasi alkohol primer. Seorang siswa melakukan percobaan oksidasi 1-propanol menggunakan K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> dalam suasana asam.<br>a. Tuliskan struktur dan nama IUPAC dari aldehida yang dihasilkan!<br>b. Tuliskan persamaan reaksi oksidasi tersebut (setarakan)!",
+      "answer": "a. Struktur: CH₃-CH₂-CHO, Nama IUPAC: propanal. b. Persamaan reaksi setara: 3CH₃CH₂CH₂OH + Cr₂O₇²⁻ + 8H⁺ → 3CH₃CH₂CHO + 2Cr³⁺ + 7H₂O.",
       "score": 8
     }
   ]
